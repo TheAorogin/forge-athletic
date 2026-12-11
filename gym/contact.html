@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>(function(){try{var t=localStorage.getItem("forge-theme");if(t==="dark"){document.documentElement.dataset.theme="dark";}}catch(e){}})();</script>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<title>Book a trial — Forge Athletic</title>
+<meta name="description" content="Book a free trial session at Forge Athletic, Lekki Phase 1, Lagos. Opening hours, address and booking form.">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css?v=7">
+</head>
+<body>
+
+<div class="progress" id="progress"></div>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<nav class="nav">
+  <div class="nav-in">
+    <a class="brand" href="index.html"><span class="brand-mark"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M8 7h17l-3.2 5.6H13.6v2.8h8.6l-3 5.2h-5.6V25H8z"/></svg></span>Forge Athletic</a>
+    <div class="nav-links" id="navLinks">
+      <a href="programs.html">Programs</a>
+      <a href="schedule.html">Schedule</a>
+      <a href="index.html#coaches">Coaches</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+      <button class="theme-btn" id="themeBtn" type="button" aria-label="Switch to dark theme" title="Switch theme"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg></button>
+      <a class="btn" href="contact.html">Book a trial</a>
+    </div>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks">Menu</button>
+  </div>
+</nav>
+
+<main id="main">
+
+  <section class="hero-band short duo">
+    <img src="https://images.unsplash.com/photo-1637430308606-86576d8fef3c?w=1600&q=70"
+         alt="Rows of exercise machines along the wall of a gym" fetchpriority="high">
+    <div class="wrap">
+      <p class="label" style="margin-bottom:20px">Contact · Lekki Phase 1</p>
+      <h1 class="display">Book<br>a trial.</h1>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <p class="lede" style="margin-bottom:clamp(32px,4vw,52px);max-width:52ch">First session is free. Tell us when you can come and we'll confirm by message within one working day.</p>
+
+      <div class="form-grid">
+
+        <div>
+          <form id="trialForm" novalidate>
+            <div class="field">
+              <label for="name">Your name</label>
+              <input id="name" name="name" type="text" autocomplete="name" required>
+              <p class="err">Please tell us your name.</p>
+            </div>
+
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" autocomplete="email" required>
+              <p class="err">That email doesn't look right.</p>
+            </div>
+
+            <div class="field">
+              <label for="phone">Phone</label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required>
+              <p class="err">Add a number we can reach you on.</p>
+            </div>
+
+            <div class="field">
+              <label for="program">Programme</label>
+              <select id="program" name="program" required>
+                <option value="">Choose one</option>
+                <option>Strength Foundations</option>
+                <option>Conditioning</option>
+                <option>Olympic Lifting</option>
+                <option>One-to-one</option>
+                <option>Not sure yet</option>
+              </select>
+              <p class="err">Pick a programme, even if it's "not sure".</p>
+            </div>
+
+            <div class="field">
+              <label for="when">Preferred time</label>
+              <select id="when" name="when">
+                <option>Early morning (05:30–07:00)</option>
+                <option>Midday (12:00)</option>
+                <option>Evening (17:30–19:00)</option>
+                <option>Saturday</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="message">Anything we should know</label>
+              <textarea id="message" name="message" placeholder="Injuries, what you've done before, what you're training for."></textarea>
+            </div>
+
+            <div class="field check">
+              <input id="consent" name="consent" type="checkbox" required>
+              <label for="consent">I'm happy to be contacted about this booking. Nothing else, no marketing list.</label>
+            </div>
+
+            <div style="position:absolute;left:-9999px" aria-hidden="true">
+              <label for="website">Website</label>
+              <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+            </div>
+
+            <button class="btn btn-solid" type="submit" style="margin-top:8px">Request a trial</button>
+
+            <p class="form-note">Goes straight to the front desk. You'll get a reference number the moment it lands.</p>
+          </form>
+
+          <div class="thanks" id="thanks" role="status" aria-live="polite">
+            <h3>Request received.</h3>
+            <p>We'll confirm your slot by message within one working day. Your reference is <b id="ref" style="color:var(--paper)">—</b>. If you need it sooner, call the front desk on <a href="tel:+2348000000000" style="color:var(--acid)">+234 800 000 0000</a>.</p>
+          </div>
+
+          <div class="thanks fail" id="failure" role="alert" aria-live="assertive" style="border-color:#ff5c5c">
+            <h3 style="color:#ff7a7a">That didn't go through.</h3>
+            <p></p>
+          </div>
+        </div>
+
+        <div>
+          <p class="label" style="margin-bottom:18px">The gym</p>
+          <dl class="info-list">
+            <div><dt>Address</dt><dd>14 Admiralty Way,<br>Lekki Phase 1, Lagos</dd></div>
+            <div><dt>Mon–Fri</dt><dd>05:30 – 21:00</dd></div>
+            <div><dt>Saturday</dt><dd>07:00 – 18:00</dd></div>
+            <div><dt>Sunday</dt><dd>Closed</dd></div>
+            <div><dt>Phone</dt><dd><a href="tel:+2348000000000">+234 800 000 0000</a></dd></div>
+            <div><dt>Email</dt><dd><a href="mailto:hello@forgeathletic.ng">hello@forgeathletic.ng</a></dd></div>
+          </dl>
+
+          <figure class="side-photo">
+            <img src="https://images.unsplash.com/photo-1771270786606-f5a0e57db762?w=900&q=75"
+                 alt="Gym equipment arranged along a wall" loading="lazy" decoding="async">
+            <figcaption><span>Fig. 06</span><span>The entrance, ground floor</span></figcaption>
+          </figure>
+
+          <div class="map"><span>Ground floor · behind the pharmacy</span></div>
+
+          <p class="form-note">Parking on the side street. Come in through the gate on the left, not the pharmacy entrance.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="index.html" style="margin-bottom:16px"><span class="brand-mark"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M8 7h17l-3.2 5.6H13.6v2.8h8.6l-3 5.2h-5.6V25H8z"/></svg></span>Forge Athletic</a>
+        <p class="muted" style="font-size:14px;max-width:32ch">14 Admiralty Way, Lekki Phase 1, Lagos. Ground floor, behind the pharmacy.</p>
+      </div>
+      <div>
+        <h4>Train</h4>
+        <ul>
+          <li><a href="programs.html">Programs</a></li>
+          <li><a href="schedule.html">Schedule</a></li>
+          <li><a href="contact.html">Book a trial</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Reach us</h4>
+        <ul>
+          <li><a href="tel:+2348000000000">+234 800 000 0000</a></li>
+          <li><a href="mailto:hello@forgeathletic.ng">hello@forgeathletic.ng</a></li>
+          <li>Mon–Fri 05:30–21:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span>© 2026 Forge Athletic</span>
+      <span>Photography via Unsplash · demo build</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/app.js?v=7"></script>
+</body>
+</html>
